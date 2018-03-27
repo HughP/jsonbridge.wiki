@@ -5,6 +5,7 @@ Some Links
 * https://jsoneditoronline.org/
 * http://citeproc-js.readthedocs.io/en/latest/csl-m/index.html#cs-layout-extension
 * https://www.npmjs.com/package/xml-js
+* https://codebeautify.org/xmltojson
 
 
 
